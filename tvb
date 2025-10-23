@@ -1,0 +1,16 @@
+#EXTM3U
+
+# Grupo: Canais Abertos do Mundo
+#-----------------------------------------------------------------------------------
+
+# TVE RS | Porto Alegre | Brasil
+#EXTINF:-1 tvg-id="TVERS" tvg-name="TVE RS | Porto Alegre | Brasil" tvg-logo="https://www.tve.com.br/themes/padrao2019/images/logos/logo.png" group-title="Canais Abertos" group-title="Brasil", TVE RS
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+
+# TV Cultura | São Paulo | Brasil
+#EXTINF:-1 tvg-id="TVCultura" tvg-name="TV Cultura | São Paulo | Brasil" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png" group-title="Brasil", TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+
+CNBC Times Brasil | São Paulo | Brasil
+#EXTINF:-1 tvg-id="CNBCTimesBrasil" tvg-name="CNBC Times Brasil | São Paulo | Brasil" tvg-logo="https://i.ibb.co/X726G1j/Times-Brasil-CNBC-logo-svg-1.png" group-title="Brasil", CNBC Times Brasil
+https://cr7v.short.gy/ManoTV/TimesBrasil/Whats75991634025/CNBC/Index.m3u8
